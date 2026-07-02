@@ -5,7 +5,7 @@
 |---|---|
 | **Versi** | 1.0 |
 | **Tanggal** | 2026-07-01 |
-| **Penulis** | Layen (ASF) |
+| **Penulis** | Asad (ASF) |
 | **Status** | Draft |
 | **Referensi** | BRD v1.1 |
 
@@ -281,7 +281,7 @@ Admin bisa menonaktifkan akun user yang bermasalah.
 
 | Versi | Tanggal | Perubahan | Oleh |
 |---|---|---|---|
-| 1.0 | 2026-07-01 | Draft awal | Layen |
+| 1.0 | 2026-07-01 | Draft awal | Asad |
 
 ---
 

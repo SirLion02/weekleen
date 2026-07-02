@@ -5,14 +5,14 @@
 |---|---|
 | **Versi** | 1.1 |
 | **Tanggal** | 2026-07-01 |
-| **Penulis** | Layen (ASF) |
+| **Penulis** | Asad (ASF) |
 | **Status** | Draft |
 
 ---
 
 ## 1. Latar Belakang
 
-**ASF (Alam Sehat Foundation)** adalah komunitas lingkungan yang menyelenggarakan kegiatan bersih-bersih berbasis sukarela — salah satunya **WEEKLEEN**, sesi cleanup mingguan bersama relawan.
+**ASF** adalah komunitas lingkungan yang menyelenggarakan kegiatan bersih-bersih berbasis sukarela — salah satunya **WEEKLEEN**, sesi cleanup mingguan bersama relawan.
 
 Saat ini tidak ada cara bagi relawan untuk **melacak kontribusi pribadi mereka** secara digital — berapa kali mereka ikut cleanup, berapa sampah yang mereka kumpulkan, jenis sampah apa yang mereka sortir. Semua ini hilang begitu saja setelah setiap sesi.
 
@@ -66,7 +66,7 @@ Weekleen dibangun dengan relawan ASF sebagai user pertama, namun dirancang agar 
 | **Relawan / User** | User utama | Log sesi pribadi, lihat progress, dapat achievement |
 | **ASF (organisasi)** | Operator awal | Data kontribusi relawan, fondasi untuk laporan dampak |
 | **Sponsor / Donatur** | Pemirsa eksternal (Phase 3) | Melihat ringkasan dampak komunitas secara agregat |
-| **Developer (Layen)** | Builder & maintainer | Membangun dan memelihara aplikasi |
+| **Developer (Asad)** | Builder & maintainer | Membangun dan memelihara aplikasi |
 
 ---
 
@@ -124,8 +124,8 @@ Harus ada leaderboard yang menampilkan ranking user berdasarkan total XP atau ko
 
 | Versi | Tanggal | Perubahan | Oleh |
 |---|---|---|---|
-| 1.0 | 2026-06-27 | Draft awal (framing koordinator-centric) | Layen |
-| 1.1 | 2026-07-01 | Revisi besar: reframe ke personal tracking app + gamifikasi | Layen |
+| 1.0 | 2026-06-27 | Draft awal (framing koordinator-centric) | Asad |
+| 1.1 | 2026-07-01 | Revisi besar: reframe ke personal tracking app + gamifikasi | Asad |
 
 ---
 
