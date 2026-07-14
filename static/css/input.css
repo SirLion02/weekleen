@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@source "../../template/*.html";
+
+@theme {
+    --color-asf-teal: #0d9e82;
+}

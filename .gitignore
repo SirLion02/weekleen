@@ -8,3 +8,12 @@ devenv.local.yaml
 
 # pre-commit
 .pre-commit-config.yaml
+
+# node_modules
+node_modules
+
+# dokumen
+docs
+
+# Secrets
+.webui_secret_key
