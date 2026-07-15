@@ -13,17 +13,16 @@ func main() {
 	http.HandleFunc("/login", handlers.LoginPageHandler)
 
 	http.HandleFunc("/login-submit", handlers.LoginSubmitHandler)
-	
+
 	http.HandleFunc("/session", handlers.SessionHandler)
 
-	http.HandleFunc("/dashboard", func(w http.ResponseWriter, r *http.Request) {
-		handlers.DashboardHandler(w, r)
-	})
-	
+	http.HandleFunc("/dashboard", handlers.DashboardHandler)
+
+	http.HandleFunc("/session/step-2", handlers.SessionHandler2)
+
 	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
 		http.Redirect(w, r, "/login", http.StatusSeeOther)
 	})
-
 
 	port := ":3000"
 	fmt.Printf("Server running at http://localhost%s\n", port)

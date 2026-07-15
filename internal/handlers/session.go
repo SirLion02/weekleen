@@ -1,17 +1,24 @@
 package handlers
 
 import (
-	"net/http"
 	"html/template"
+	"net/http"
 )
 
-func SessionHandler (w http.ResponseWriter, r *http.Request) {
-	tmpl, err := template.ParseFiles("template/base.html", "template/session1.html")
+var templates = template.Must(template.ParseGlob("template/*.html"))
+
+func SessionHandler(w http.ResponseWriter, r *http.Request) {
+	err := templates.ExecuteTemplate(w, "base.html", nil)
 	if err != nil {
-		http.Error(w, "template error", http.StatusInternalServerError)
+		http.Error(w, "template error: "+err.Error(), http.StatusInternalServerError)
 		return
 	}
+}
 
-	tmpl.ExecuteTemplate(w, "base.html", nil)
-
+func SessionHandler2(w http.ResponseWriter, r *http.Request) {
+	err := templates.ExecuteTemplate(w, "session2.html", nil)
+	if err != nil {
+		http.Error(w, "template error: "+err.Error(), http.StatusInternalServerError)
+		return
+	}
 }
